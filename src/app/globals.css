@@ -1,6 +1,10 @@
 @import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap');
 @import "tailwindcss";
 
+/* Tailwind v4 only applies hover styles when the primary pointer can hover.
+   Drop that gate so touch screens get them on tap. */
+@custom-variant hover (&:hover);
+
 :root {
   /* Light Theme (Default) */
   --background: #f8f9fa;
