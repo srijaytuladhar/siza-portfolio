@@ -27,7 +27,7 @@ const Education = () => {
                     <div className="absolute left-4 md:left-1/2 top-0 h-full border-l-4 border-retro-yellow/30 -translate-x-1/2" />
 
                     {levels.map((level, index) => (
-                        <div key={index} className="relative mb-16">
+                        <div key={index} data-reveal className="relative mb-16">
                             {/* Icon on the line */}
                             <div className="absolute left-4 md:left-1/2 top-0 -translate-x-1/2 z-10 bg-retro-black py-1">
                                 <GraduationCap className="text-retro-yellow fill-retro-yellow" size={24} />
@@ -38,7 +38,7 @@ const Education = () => {
                                 <div className={`ml-8 md:ml-0 ${index % 2 === 0 ? 'block' : 'hidden md:block md:invisible'}`}>
                                     {index % 2 === 0 && (
                                         <div className="md:text-right">
-                                            <PixelBorder variant="yellow" className="bg-retro-black/40 inline-block text-left w-full md:w-auto md:max-w-[400px]">
+                                            <PixelBorder variant="yellow" className="wow-card bg-retro-black/80 inline-block text-left w-full md:w-auto md:max-w-[400px]">
                                                 <div className="p-4 md:p-6">
                                                     <h3 className="text-sm md:text-lg font-bold text-retro-yellow mb-1 break-all">{level.title}</h3>
                                                     <p className="text-[10px] md:text-sm text-retro-green mb-2 break-all flex flex-wrap gap-x-2">
@@ -57,7 +57,7 @@ const Education = () => {
                                 <div className={`ml-8 md:ml-0 ${index % 2 !== 0 ? 'block' : 'hidden md:block md:invisible'}`}>
                                     {index % 2 !== 0 && (
                                         <div className="text-left">
-                                            <PixelBorder variant="yellow" className="bg-retro-black/40 inline-block text-left w-full md:w-auto md:max-w-[400px]">
+                                            <PixelBorder variant="yellow" className="wow-card bg-retro-black/80 inline-block text-left w-full md:w-auto md:max-w-[400px]">
                                                 <div className="p-4 md:p-6">
                                                     <h3 className="text-base md:text-lg font-bold text-retro-yellow mb-1">{level.title}</h3>
                                                     <p className="text-xs md:text-sm text-retro-green mb-2">{level.school} | {level.period}</p>

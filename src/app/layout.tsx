@@ -61,11 +61,7 @@ export default function RootLayout({
             (function() {
               try {
                 var theme = localStorage.getItem('theme');
-                if (theme === 'dark') {
-                  document.documentElement.setAttribute('data-theme', 'dark');
-                } else {
-                  document.documentElement.setAttribute('data-theme', 'light');
-                }
+                document.documentElement.setAttribute('data-theme', theme === 'light' ? 'light' : 'dark');
               } catch (e) {}
             })();
           `,

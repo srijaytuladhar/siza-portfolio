@@ -6,13 +6,17 @@ import Education from "@/components/Education";
 import Certificates from "@/components/Certificates";
 import Footer from "@/components/Footer";
 import CRTOverlay from "@/components/CRTOverlay";
+import Effects from "@/components/Effects";
+import HighScores from "@/components/HighScores";
 
 export default function Home() {
   return (
     <main className="min-h-screen">
       <CRTOverlay />
+      <Effects />
       <Navbar />
       <Hero />
+      <HighScores />
       <Skills />
       <Experience />
       <Education />

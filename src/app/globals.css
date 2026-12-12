@@ -39,6 +39,7 @@
 }
 
 html {
+  background-color: var(--background);
   scroll-behavior: smooth;
   scroll-padding-top: 80px;
   /* Adjust based on navbar height */
@@ -49,7 +50,6 @@ body {
   max-width: 100vw;
   overflow-x: clip;
   /* clip prevents horizontal scroll without breaking sticky positioning */
-  background-color: var(--background);
   color: var(--foreground);
   font-family: var(--font-retro);
   image-rendering: pixelated;
@@ -280,4 +280,169 @@ body {
 
 .retro-scroll-glitch {
   animation: glitch-scroll 0.4s ease-out;
+}
+
+/* ---- Effects ---- */
+.xp-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  z-index: 60;
+  background: linear-gradient(90deg, var(--retro-green), var(--retro-yellow));
+  transform: scaleX(0);
+  transform-origin: left;
+}
+
+.pixel-field,
+.retro-grid {
+  position: fixed;
+  left: 0;
+  pointer-events: none;
+  z-index: -1;
+}
+
+.pixel-field {
+  top: 0;
+  width: 100%;
+  height: 100%;
+}
+
+/* Perspective floor scrolling towards the viewer */
+.retro-grid {
+  bottom: 0;
+  width: 100%;
+  height: 45vh;
+  opacity: 0.18;
+  background-image:
+    linear-gradient(var(--retro-green) 2px, transparent 2px),
+    linear-gradient(90deg, var(--retro-green) 2px, transparent 2px);
+  background-size: 48px 48px;
+  transform: perspective(300px) rotateX(55deg) scale(1.8);
+  transform-origin: bottom;
+  mask-image: linear-gradient(to top, black, transparent);
+  animation: grid-run 1.6s linear infinite;
+}
+
+@keyframes grid-run {
+  to {
+    background-position: 0 48px;
+  }
+}
+
+.neon {
+  text-shadow: 0 0 8px color-mix(in srgb, currentColor 70%, transparent), 0 0 24px color-mix(in srgb, currentColor 40%, transparent);
+}
+
+.glitch-title {
+  animation: title-glitch 4s steps(1) infinite;
+}
+
+@keyframes title-glitch {
+  0%, 92%, 100% {
+    text-shadow: 0 0 12px color-mix(in srgb, var(--retro-green) 60%, transparent);
+    transform: none;
+  }
+  93% {
+    text-shadow: -4px 0 #ff00c1, 4px 0 #00fff9;
+    transform: translateX(3px);
+  }
+  96% {
+    text-shadow: 4px 0 #ff00c1, -4px 0 #00fff9;
+    transform: translateX(-3px);
+  }
+}
+
+.avatar-float {
+  animation: avatar-float 4s ease-in-out infinite;
+  filter: drop-shadow(0 0 18px color-mix(in srgb, var(--retro-green) 55%, transparent));
+}
+
+@keyframes avatar-float {
+  50% {
+    translate: 0 -10px;
+  }
+}
+
+.wow-card {
+  transition: translate 0.25s, filter 0.25s, background-color 0.25s;
+}
+
+.wow-card:hover {
+  translate: 0 -8px;
+  filter: drop-shadow(0 10px 18px color-mix(in srgb, var(--retro-green) 45%, transparent));
+}
+
+.ticker {
+  overflow: hidden;
+}
+
+.ticker-track {
+  display: flex;
+  width: max-content;
+  animation: ticker 28s linear infinite;
+}
+
+@keyframes ticker {
+  to {
+    transform: translateX(-50%);
+  }
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(48px);
+  transition: opacity 0.6s ease-out, transform 0.6s cubic-bezier(0.2, 1.4, 0.4, 1);
+}
+
+.reveal.reveal-in {
+  opacity: 1;
+  transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .retro-grid,
+  .glitch-title,
+  .avatar-float,
+  .ticker-track {
+    animation: none;
+  }
+}
+
+/* Glitch swap between the two profile photos */
+.glitch-in {
+  animation: swap-in 0.6s steps(1) both;
+}
+
+.glitch-out {
+  animation: swap-out 0.6s steps(1) both;
+}
+
+@keyframes swap-in {
+  0% { opacity: 0; }
+  10% { opacity: 1; clip-path: inset(10% 0 65% 0); transform: translateX(-14px); filter: hue-rotate(90deg) saturate(3); }
+  25% { clip-path: inset(55% 0 15% 0); transform: translateX(16px); filter: hue-rotate(-90deg) saturate(3); }
+  40% { opacity: 0; }
+  50% { opacity: 1; clip-path: inset(30% 0 30% 0); transform: translateX(-8px) skewX(12deg); filter: invert(0.8); }
+  65% { clip-path: inset(0 0 45% 0); transform: translateX(10px); filter: contrast(2) brightness(1.4); }
+  80% { clip-path: inset(0); transform: translateX(-4px); filter: drop-shadow(6px 0 #ff00c1) drop-shadow(-6px 0 #00fff9); }
+  100% { opacity: 1; clip-path: inset(0); transform: none; filter: none; }
+}
+
+@keyframes swap-out {
+  0% { opacity: 1; }
+  10% { clip-path: inset(60% 0 5% 0); transform: translateX(12px); filter: hue-rotate(-120deg); }
+  25% { clip-path: inset(5% 0 70% 0); transform: translateX(-16px); filter: invert(1); }
+  40% { opacity: 1; clip-path: inset(0); transform: translateX(6px); filter: drop-shadow(-8px 0 #ff00c1) drop-shadow(8px 0 #00fff9); }
+  50% { opacity: 0; }
+  65% { opacity: 1; clip-path: inset(40% 0 40% 0); transform: translateX(-10px); }
+  80%, 100% { opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .glitch-in,
+  .glitch-out {
+    animation-duration: 1ms;
+  }
 }

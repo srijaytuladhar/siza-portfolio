@@ -54,7 +54,7 @@ const Experience = () => {
                     <div className="absolute left-4 md:left-1/2 top-0 h-full border-l-4 border-retro-green/30 -translate-x-1/2" />
 
                     {quests.map((quest, index) => (
-                        <div key={index} className="relative mb-16">
+                        <div key={index} data-reveal className="relative mb-16">
                             {/* Icon on the line */}
                             <div className="absolute left-4 md:left-1/2 top-0 -translate-x-1/2 z-10 bg-retro-black py-1">
                                 <Briefcase className="text-retro-green fill-retro-green" size={24} />
@@ -65,7 +65,7 @@ const Experience = () => {
                                 <div className={`ml-8 md:ml-0 ${index % 2 === 0 ? 'block' : 'hidden md:block md:invisible'}`}>
                                     {index % 2 === 0 && (
                                         <div className="md:text-right">
-                                            <PixelBorder variant="green" className="bg-retro-black/40 inline-block text-left w-full md:w-auto md:max-w-[600px]">
+                                            <PixelBorder variant="green" className="wow-card bg-retro-black/80 inline-block text-left w-full md:w-auto md:max-w-[600px]">
                                                 <div className="p-4 md:p-6">
                                                     <h3 className="text-sm md:text-lg font-bold text-retro-green mb-1 break-all">{quest.title}</h3>
                                                     <p className="text-[10px] md:text-sm text-retro-yellow mb-2 break-all flex flex-wrap gap-x-2">
@@ -92,7 +92,7 @@ const Experience = () => {
                                 <div className={`ml-8 md:ml-0 ${index % 2 !== 0 ? 'block' : 'hidden md:block md:invisible'}`}>
                                     {index % 2 !== 0 && (
                                         <div className="text-left">
-                                            <PixelBorder variant="green" className="bg-retro-black/40 inline-block text-left w-full md:w-auto md:max-w-[600px]">
+                                            <PixelBorder variant="green" className="wow-card bg-retro-black/80 inline-block text-left w-full md:w-auto md:max-w-[600px]">
                                                 <div className="p-4 md:p-6">
                                                     <h3 className="text-sm md:text-lg font-bold text-retro-green mb-1 break-all">{quest.title}</h3>
                                                     <p className="text-[10px] md:text-sm text-retro-yellow mb-2 break-all flex flex-wrap gap-x-2">

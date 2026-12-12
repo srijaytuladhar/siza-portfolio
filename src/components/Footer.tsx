@@ -5,7 +5,7 @@ import PixelBorder from './PixelBorder';
 const Footer = () => {
     return (
         <footer id="contact" className="py-20 px-4 mt-20">
-            <div className="max-w-4xl mx-auto">
+            <div data-reveal className="max-w-4xl mx-auto">
                 <PixelBorder variant="yellow" className="bg-retro-black px-4 md:p-8">
                     <div className="p-4 md:p-0">
                         <h2 className="text-xl md:text-2xl mb-8 text-center">&lt;FINAL_BOSS_CHAT /&gt;</h2>

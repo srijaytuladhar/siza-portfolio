@@ -32,9 +32,9 @@ const Skills = () => {
                 <h2 className="text-xl sm:text-3xl mb-12 text-center text-retro-yellow">&lt;SKILL_TREE /&gt;</h2>
                 <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
                     {skillGroups.map((group, index) => (
+                        <div key={index} data-reveal className="flex" style={{ transitionDelay: `${index * 120}ms` }}>
                         <PixelBorder
-                            key={index}
-                            className="bg-retro-black/50 hover:bg-retro-black transition-colors h-full w-full"
+                            className="wow-card bg-retro-black/70 hover:bg-retro-black w-full"
                             variant={index % 3 === 0 ? 'green' : index % 3 === 1 ? 'yellow' : 'white'}
                         >
                             <div className="p-4 h-full">
@@ -51,6 +51,7 @@ const Skills = () => {
                                 </ul>
                             </div>
                         </PixelBorder>
+                        </div>
                     ))}
                 </div>
             </div>

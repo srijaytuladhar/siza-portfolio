@@ -79,6 +79,7 @@ const Certificates = () => {
                     {certs.map((cert, index) => (
                         <a
                             key={index}
+                            data-reveal
                             href={cert.link}
                             target="_blank"
                             rel="noopener noreferrer"
