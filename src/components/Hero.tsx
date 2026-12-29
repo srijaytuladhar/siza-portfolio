@@ -53,11 +53,11 @@ const Hero = () => {
                     </h1>
                     <div className="min-h-[3rem] mb-8">
                         <span className="typewriter text-[11px] sm:text-base xl:text-lg inline-block max-w-full">
-                            SENIOR_BACKEND_ENGINEER
+                            FULL_STACK_ENGINEER
                         </span>
                     </div>
                     <p className="text-sm md:text-lg mb-8 leading-relaxed opacity-80 max-w-2xl mx-auto lg:mx-0">
-                        SENIOR BACKEND ENGINEER WITH 5+ YEARS’ EXPERIENCE BUILDING SCALABLE, CLOUD-NATIVE DIGITAL PAYMENT SYSTEMS. STRONG IN JAVA, SPRING BOOT, MICROSERVICES, KUBERNETES, AND DISTRIBUTED ARCHITECTURES, WITH EXPERTISE IN HIGH-AVAILABILITY FINTECH PLATFORMS AND PRODUCTION-GRADE API DEVELOPMENT.
+                        FULL STACK ENGINEER ON THE SITE RELIABILITY ENGINEERING TEAM AT FONEPAY, NEPAL’S NATIONAL PAYMENT NETWORK, WITH 5+ YEARS’ EXPERIENCE. I DESIGN AND RUN JAVA, SPRING BOOT, KAFKA AND REDIS MICROSERVICES ON KUBERNETES THAT HANDLE MORE THAN 1 MILLION TRANSACTIONS DAILY.
                     </p>
                     <div className="flex flex-col sm:flex-row justify-center lg:justify-start gap-4">
                         <RetroButton

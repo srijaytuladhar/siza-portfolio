@@ -6,18 +6,44 @@ import WolverhamptonLogo from './WolverhamptonLogo';
 const Education = () => {
     const levels = [
         {
-            title: 'Master of Business Administration (IMBA)',
-            school: 'University of Wolverhampton',
+            title: 'International MBA (International Business Administration), with Merit',
+            school: 'University of Wolverhampton, UK',
             period: 'Mar 2022 – Jun 2024',
-            description: 'ACQUIRED STRATEGIC MANAGEMENT XP AND BUSINESS LEADERSHIP BUFFS.'
+            campus: 'Taught at Herald College Kathmandu, part-time',
+            points: [
+                "Master's thesis (Masters Research Project, 60 credits, 65%): a quantitative survey of online payment users, analysing how payment services relate to impulse buying and financial decision-making."
+            ]
         },
         {
-            title: 'BSc (Hons) Computing',
-            school: 'University of Wolverhampton',
-            period: 'Nov 2017 – Jul 2021',
-            description: 'COMPLETED CORE MISSIONS IN SOFTWARE ENGINEERING, SYSTEMS ARCHITECTURE, AND PROBLEM SOLVING.'
+            title: 'BSc (Hons) Computer Science, First Class Honours',
+            school: 'University of Wolverhampton, UK',
+            period: '2017 – 2020',
+            campus: 'Taught at Herald College Kathmandu',
+            points: [
+                'Final-year project (77%): object detection and augmented reality tourist guide, built with TensorFlow and Python.',
+                'Big Data (87%), High Performance Computing (73%), Artificial Intelligence and Machine Learning (72%).'
+            ]
         }
     ];
+
+    const card = (level: (typeof levels)[number]) => (
+        <PixelBorder variant="yellow" className="wow-card bg-retro-black/80 inline-block text-left w-full md:w-auto md:max-w-[400px]">
+            <div className="p-4 md:p-6 uppercase">
+                <WolverhamptonLogo className="w-16 md:w-20 h-auto mb-3" />
+                <h3 className="text-sm md:text-base font-bold text-retro-yellow mb-3 leading-relaxed break-words">{level.title}</h3>
+                <p className="text-[10px] md:text-xs text-retro-green mb-1 leading-relaxed">{level.school} | {level.period}</p>
+                <p className="text-[10px] text-retro-green opacity-60 mb-4 leading-relaxed">{level.campus}</p>
+                <ul className="text-[10px] md:text-xs leading-relaxed space-y-3 list-none">
+                    {level.points.map((point) => (
+                        <li key={point} className="flex gap-2">
+                            <span className="text-retro-yellow flex-shrink-0">▶</span>
+                            <span className="min-w-0 break-words opacity-80">{point}</span>
+                        </li>
+                    ))}
+                </ul>
+            </div>
+        </PixelBorder>
+    );
 
     return (
         <section id="education" className="py-20 px-4">
@@ -39,18 +65,7 @@ const Education = () => {
                                 <div className={`ml-8 md:ml-0 ${index % 2 === 0 ? 'block' : 'hidden md:block md:invisible'}`}>
                                     {index % 2 === 0 && (
                                         <div className="md:text-right">
-                                            <PixelBorder variant="yellow" className="wow-card bg-retro-black/80 inline-block text-left w-full md:w-auto md:max-w-[400px]">
-                                                <div className="p-4 md:p-6">
-                                                    <WolverhamptonLogo className="w-16 md:w-20 h-auto mb-3" />
-                                                    <h3 className="text-sm md:text-lg font-bold text-retro-yellow mb-1 break-all">{level.title}</h3>
-                                                    <p className="text-[10px] md:text-sm text-retro-green mb-2 break-all flex flex-wrap gap-x-2">
-                                                        <span>{level.school}</span>
-                                                        <span className="hidden md:inline">|</span>
-                                                        <span>{level.period}</span>
-                                                    </p>
-                                                    <p className="text-[10px] md:text-sm opacity-80 leading-relaxed break-words">{level.description}</p>
-                                                </div>
-                                            </PixelBorder>
+                                            {card(level)}
                                         </div>
                                     )}
                                 </div>
@@ -59,14 +74,7 @@ const Education = () => {
                                 <div className={`ml-8 md:ml-0 ${index % 2 !== 0 ? 'block' : 'hidden md:block md:invisible'}`}>
                                     {index % 2 !== 0 && (
                                         <div className="text-left">
-                                            <PixelBorder variant="yellow" className="wow-card bg-retro-black/80 inline-block text-left w-full md:w-auto md:max-w-[400px]">
-                                                <div className="p-4 md:p-6">
-                                                    <WolverhamptonLogo className="w-16 md:w-20 h-auto mb-3" />
-                                                    <h3 className="text-base md:text-lg font-bold text-retro-yellow mb-1">{level.title}</h3>
-                                                    <p className="text-xs md:text-sm text-retro-green mb-2">{level.school} | {level.period}</p>
-                                                    <p className="text-xs md:text-sm opacity-80 leading-relaxed">{level.description}</p>
-                                                </div>
-                                            </PixelBorder>
+                                            {card(level)}
                                         </div>
                                     )}
                                 </div>

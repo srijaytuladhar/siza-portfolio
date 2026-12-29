@@ -16,14 +16,14 @@ const geistMono = Geist_Mono({
 import { ThemeProvider } from "@/components/ThemeProvider";
 
 export const metadata: Metadata = {
-  title: "Srijay Tuladhar | Senior Backend Engineer Portfolio",
-  description: "Official portfolio of Srijay Tuladhar, a Senior Backend Engineer. Showcasing expertise in backend development, scalable architecture, and technical leadership.",
+  title: "Srijay Tuladhar | Full Stack Engineer Portfolio",
+  description: "Official portfolio of Srijay Tuladhar, a Full Stack Engineer. Showcasing expertise in full stack and backend development, scalable architecture, and technical leadership.",
   alternates: {
     canonical: "https://srijaytuladhar.com.np",
   },
   openGraph: {
-    title: "Srijay Tuladhar | Senior Backend Engineer Portfolio",
-    description: "Official portfolio of Srijay Tuladhar, a Senior Backend Engineer specializing in scalable architecture and technical leadership.",
+    title: "Srijay Tuladhar | Full Stack Engineer Portfolio",
+    description: "Official portfolio of Srijay Tuladhar, a Full Stack Engineer specializing in scalable architecture and technical leadership.",
     url: "https://srijaytuladhar.com.np",
     siteName: "Srijay Tuladhar Portfolio",
     images: [
@@ -31,7 +31,7 @@ export const metadata: Metadata = {
         url: "/profile-8bit-v4.png",
         width: 1200,
         height: 630,
-        alt: "Srijay Tuladhar - Senior Backend Engineer",
+        alt: "Srijay Tuladhar - Full Stack Engineer",
       },
     ],
     locale: "en_US",
@@ -39,8 +39,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Srijay Tuladhar | Senior Backend Engineer Portfolio",
-    description: "Official portfolio of Srijay Tuladhar, a Senior Backend Engineer specializing in scalable architecture.",
+    title: "Srijay Tuladhar | Full Stack Engineer Portfolio",
+    description: "Official portfolio of Srijay Tuladhar, a Full Stack Engineer specializing in scalable architecture.",
     images: ["/profile-8bit-v4.png"],
   },
   other: {

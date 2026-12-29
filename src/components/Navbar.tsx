@@ -25,10 +25,11 @@ const Navbar = () => {
                         <ThemeToggle />
                     </div>
                 </div>
-                <div className="flex gap-3 sm:gap-4 md:gap-6 overflow-x-auto md:overflow-visible w-full md:w-auto justify-center py-2 md:py-0 scrollbar-hide items-center">
+                <div className="flex flex-wrap md:flex-nowrap gap-3 sm:gap-4 md:gap-6 w-full md:w-auto justify-center py-2 md:py-0 items-center">
                     <Link href="#hero" onClick={triggerGlitch} className="text-[10px] md:text-sm hover:text-retro-yellow transition-colors underline-offset-4 hover:underline whitespace-nowrap font-retro">HERO</Link>
                     <Link href="#skills" onClick={triggerGlitch} className="text-[10px] md:text-sm hover:text-retro-yellow transition-colors underline-offset-4 hover:underline whitespace-nowrap font-retro">STATS</Link>
                     <Link href="#experience" onClick={triggerGlitch} className="text-[10px] md:text-sm hover:text-retro-yellow transition-colors underline-offset-4 hover:underline whitespace-nowrap font-retro">QUESTS</Link>
+                    <Link href="#projects" onClick={triggerGlitch} className="text-[10px] md:text-sm hover:text-retro-yellow transition-colors underline-offset-4 hover:underline whitespace-nowrap font-retro">PROJECTS</Link>
                     <Link href="#contact" onClick={triggerGlitch} className="text-[10px] md:text-sm hover:text-retro-yellow transition-colors underline-offset-4 hover:underline whitespace-nowrap font-retro">CONTACT</Link>
                     <a
                         href="/Srijay-Tuladhar-CV-2026.pdf"

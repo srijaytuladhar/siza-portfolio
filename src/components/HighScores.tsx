@@ -1,9 +1,9 @@
 // Headline numbers, all taken from the experience section.
 const scores = [
     { value: '5+', label: 'YEARS XP' },
-    { value: '10K+', label: 'CONCURRENT TXNS' },
+    { value: '1M+', label: 'DAILY TXNS' },
     { value: '99.9%', label: 'UPTIME' },
-    { value: '40%', label: 'FASTER DEPLOYS' },
+    { value: '40%', label: 'LOWER LATENCY' },
 ];
 
 const stack = ['JAVA', 'SPRING BOOT', 'KUBERNETES', 'KAFKA', 'REDIS', 'DOCKER', 'MICROSERVICES', 'ANGULAR', 'REACT', 'POSTGRESQL'];
