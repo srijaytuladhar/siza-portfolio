@@ -1,6 +1,7 @@
 import React from 'react';
 import { Briefcase } from 'lucide-react';
 import PixelBorder from './PixelBorder';
+import FonepayLogo from './FonepayLogo';
 
 const Experience = () => {
     const quests = [
@@ -67,6 +68,7 @@ const Experience = () => {
                                         <div className="md:text-right">
                                             <PixelBorder variant="green" className="wow-card bg-retro-black/80 inline-block text-left w-full md:w-auto md:max-w-[600px]">
                                                 <div className="p-4 md:p-6">
+                                                    <FonepayLogo className="w-24 md:w-36 h-auto mb-3" />
                                                     <h3 className="text-sm md:text-lg font-bold text-retro-green mb-1 break-all">{quest.title}</h3>
                                                     <p className="text-[10px] md:text-sm text-retro-yellow mb-2 break-all flex flex-wrap gap-x-2">
                                                         <span>{quest.company}</span>
@@ -94,6 +96,7 @@ const Experience = () => {
                                         <div className="text-left">
                                             <PixelBorder variant="green" className="wow-card bg-retro-black/80 inline-block text-left w-full md:w-auto md:max-w-[600px]">
                                                 <div className="p-4 md:p-6">
+                                                    <FonepayLogo className="w-24 md:w-36 h-auto mb-3" />
                                                     <h3 className="text-sm md:text-lg font-bold text-retro-green mb-1 break-all">{quest.title}</h3>
                                                     <p className="text-[10px] md:text-sm text-retro-yellow mb-2 break-all flex flex-wrap gap-x-2">
                                                         <span>{quest.company}</span>

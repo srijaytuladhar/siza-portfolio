@@ -1,6 +1,7 @@
 import React from 'react';
 import { GraduationCap } from 'lucide-react';
 import PixelBorder from './PixelBorder';
+import WolverhamptonLogo from './WolverhamptonLogo';
 
 const Education = () => {
     const levels = [
@@ -40,6 +41,7 @@ const Education = () => {
                                         <div className="md:text-right">
                                             <PixelBorder variant="yellow" className="wow-card bg-retro-black/80 inline-block text-left w-full md:w-auto md:max-w-[400px]">
                                                 <div className="p-4 md:p-6">
+                                                    <WolverhamptonLogo className="w-16 md:w-20 h-auto mb-3" />
                                                     <h3 className="text-sm md:text-lg font-bold text-retro-yellow mb-1 break-all">{level.title}</h3>
                                                     <p className="text-[10px] md:text-sm text-retro-green mb-2 break-all flex flex-wrap gap-x-2">
                                                         <span>{level.school}</span>
@@ -59,6 +61,7 @@ const Education = () => {
                                         <div className="text-left">
                                             <PixelBorder variant="yellow" className="wow-card bg-retro-black/80 inline-block text-left w-full md:w-auto md:max-w-[400px]">
                                                 <div className="p-4 md:p-6">
+                                                    <WolverhamptonLogo className="w-16 md:w-20 h-auto mb-3" />
                                                     <h3 className="text-base md:text-lg font-bold text-retro-yellow mb-1">{level.title}</h3>
                                                     <p className="text-xs md:text-sm text-retro-green mb-2">{level.school} | {level.period}</p>
                                                     <p className="text-xs md:text-sm opacity-80 leading-relaxed">{level.description}</p>
